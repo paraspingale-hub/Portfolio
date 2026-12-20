@@ -230,3 +230,8 @@ h1 { margin: 0; display: grid; line-height: .84; font-family: 'Manrope', Arial, 
 .resume-hero-btn:hover span {
   transform: translate(3px, -3px);
 }
+
+/* Keep multiple project actions stacked beneath each other. */
+.project-description > a {
+  display: flex;
+}

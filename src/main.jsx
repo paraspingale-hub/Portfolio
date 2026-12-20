@@ -228,9 +228,21 @@ function BuildProcess({ filter, onFilterChange, isStandalone = false }) {
 
 const projects = [
   {
+    title: 'Project-CodeMind: Local Codebase Intelligence VS Code Extension',
+    stack: ['Python', 'Graph-RAG', 'Vector Databases', 'LLMs', 'VS Code API'],
+    github: 'https://github.com/paraspingale-hub/CodeMind',
+    highlights: [
+      'Developed a local VS Code extension with an in-editor chatbot panel that parses repositories into structured metadata and dependency graphs for codebase navigation.',
+      'Engineered a hybrid query-routing engine combining keyword search, semantic vector search, and RAG-augmented LLM synthesis selected by user query intent.',
+      'Optimized context retrieval so developers can query project architecture and get grounded answers directly inside the IDE.',
+      'Implemented response caching for repeated queries, cutting latency from 22.7s to 2.0s (~11×), measured in the live VS Code extension.'
+    ]
+  },
+  {
     title: 'SmartHire – AI Mock Interview Agent',
     stack: ['Python', 'LLMs', 'Ollama', 'Llama 3', 'Gemini API', 'Streamlit'],
     github: 'https://github.com/paraspingale-hub/Interview_ats_Assist',
+    liveDemo: 'https://smarthire-paraspingale.streamlit.app/interview',
     highlights: [
       'Designed a multi-agent evaluation architecture where specialized agents assess technical accuracy, communication clarity, and confidence for more reliable, bias-resistant feedback.',
       'Integrated Ollama (Llama 3) and Gemini API with structured prompt engineering for role-specific questions and personalized feedback reports.',
@@ -320,6 +332,7 @@ function ProjectPage() {
               <h2>{project.title}</h2>
               <ul>{project.highlights.map((highlight) => <li key={highlight}>{highlight}</li>)}</ul>
               <a href={project.github} target="_blank" rel="noreferrer">View repository <span>↗</span></a>
+              {project.liveDemo && <a href={project.liveDemo} target="_blank" rel="noreferrer">View live demo <span>↗</span></a>}
             </div>
           </article>
         ))}
