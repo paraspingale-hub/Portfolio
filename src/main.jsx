@@ -582,7 +582,7 @@ function App() {
             <button onClick={() => setMoreOpen(!moreOpen)} className="more-link">More <span>⌄</span></button>
             {moreOpen && (
               <div className="more-dropdown">
-                <a href="/resume/Resume.pdf" download="Paras_Pingale_Resume.pdf" onClick={() => setMoreOpen(false)}>
+                <a href="/resume/Paras_Rahul_Pingale.pdf" download="Paras_Pingale_Resume.pdf" onClick={() => setMoreOpen(false)}>
                   Download my Resume
                 </a>
               </div>
@@ -608,7 +608,7 @@ function App() {
           <p>DEVELOPER&nbsp; • &nbsp;CREATOR&nbsp; • &nbsp;THINKER&nbsp; • &nbsp;LEARNER</p>
           <p className="signature">making ideas <em>move.</em></p>
           <div className="hero-resume">
-            <a href="/resume/Resume.pdf" target="_blank" rel="noopener noreferrer" className="resume-hero-btn">Resume <span>↗</span></a>
+            <a href="/resume/Paras_Rahul_Pingale.pdf" target="_blank" rel="noopener noreferrer" className="resume-hero-btn">Resume <span>↗</span></a>
           </div>
         </div>
       </section>
